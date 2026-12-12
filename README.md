@@ -1,5 +1,4 @@
-outputs
-README.md
+
 <div align="center">
 
 # Olá, eu sou o Thomaz! 👋
